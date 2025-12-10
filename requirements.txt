@@ -1,0 +1,12 @@
+Flask
+Flask-SQLAlchemy
+Flask-Migrate
+Flask-WTF
+WTForms
+pandas
+openpyxl
+scikit-learn
+numpy
+python-dotenv
+Flask-Login
+gunicorn

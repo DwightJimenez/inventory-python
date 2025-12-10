@@ -1,0 +1,25 @@
+# Python compiled files
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+venv/
+env/
+
+# Database (Exclude your actual data!)
+*.db
+*.sqlite3
+
+# Excel Exports (Generated files)
+*.xlsx
+*.csv
+
+# Environment variables (API keys/Secrets)
+.env
+
+# IDE/Editor settings
+.vscode/
+.idea/
+
+# Mac OS metadata (if you share with Mac users)
+.DS_Store
